@@ -1,0 +1,6 @@
+{
+  "plugins": [
+    "../plugins/cells-java/plugin.json"
+  ],
+  "compositions": []
+}

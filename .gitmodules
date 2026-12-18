@@ -1,0 +1,6 @@
+[submodule "engine"]
+	path = engine
+	url = https://github.com/aspose-core-mcp/context-engine.git
+[submodule "plugins/cells-java"]
+	path = plugins/cells-java
+	url = https://github.com/aspose-cells-mcp/java-plugin.git
