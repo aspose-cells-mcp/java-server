@@ -36,7 +36,7 @@ Requires Git and Python 3.12 or newer. Run from this repository root:
 
 Setup initializes only `engine` and `plugins/cells-java`, installs the engine into `.venv`, creates a separate plugin interpreter, and verifies catalog registration, retrieval-profile loading, and fixture extraction. It does not download source corpora or publish content.
 
-The pinned engine must include Java serving: retrieval profiles that accept `com.<product>.` symbols and the `/cells/java/mcp/v1/streamable-http` route ([context-engine#22](https://github.com/aspose-core-mcp/context-engine/pull/22), branch `feat/java-serving`). `verify_registration.py` fails if either is missing.
+The pinned engine must include Java serving: retrieval profiles that accept `com.<product>.` symbols and the `/cells/java/mcp/v1/streamable-http` route (merged into engine `main` with [context-engine#22](https://github.com/aspose-core-mcp/context-engine/pull/22) on 21 December 2026). `verify_registration.py` fails if either is missing.
 
 ## Run the server
 
